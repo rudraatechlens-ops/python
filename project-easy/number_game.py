@@ -2,12 +2,12 @@
 import random
 
 
-select_end_range = input("Enter a number")
+select_end_range = input("Enter a number ")
 
 if select_end_range.isdigit():
-  int(select_end_range)
+  select_end_range = int(select_end_range)
 
-  if select_end_range >= 0:
+  if select_end_range <= 0:
     print("End range doesn't be 0")
     quit()
 else:
@@ -21,7 +21,7 @@ while True:
   count += 1 
   user_guess = input("Guess the number: ") 
   if user_guess.isdigit():
-    int(user_guess)
+    user_guess = int(user_guess)
   else:
     print("Try to enter Digit Next time")
     continue
