@@ -1,13 +1,15 @@
-#This is a basic level Quiz Game
+# This is a basic level Quiz Game.
 print("Welcome to computer QUIZ by py Rudra ")
 
+# Ask whether the player wants to start the quiz.
 playing = input("You want to play Game YES/No: ").strip().lower()
 if playing != 'yes' and playing != 'y':
   quit()
 
-#Count tatal score, if user give correct answer increament score by one.
+# Keep track of how many answers the player gets right.
 score = 0
 
+# Ask each quiz question and add one point for every correct answer.
 answer1 = input("\nWhat is the process of finding and fixing errors in code called? ").strip().lower()
 if answer1 == "debugging":
   print("Correct!")
