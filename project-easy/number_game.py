@@ -1,19 +1,36 @@
 # NUmber guessing game 
 import random
 
-number = random.randint(1, 100)
-user_guess = 0
-count = 1
 
-while user_guess != number:
+select_end_range = input("Enter a number")
 
-  try:
-    user_guess = int(input("Guess number1 between 1 to 10: "))
-  except ValueError:
-    print("Guess must Be string") 
+if select_end_range.isdigit():
+  int(select_end_range)
 
-  if user_guess > number:
-    print("Number doesn't > then 100") 
-  elif user_guess == number:
-    print(f"You win\nTotal Guesses is {count} ")
+  if select_end_range >= 0:
+    print("End range doesn't be 0")
+    quit()
+else:
+  print("Try to enter Digit Next time")
+  quit()
+
+number = random.randint(0, select_end_range)
+count = 0
+
+while True:
+  count += 1 
+  user_guess = input("Guess the number: ") 
+  if user_guess.isdigit():
+    int(user_guess)
+  else:
+    print("Try to enter Digit Next time")
+    continue
+  
+  if user_guess == number:
+    print(f"\nYou win\nTotal Guesses is {count} ")
     break
+  elif user_guess > number:
+    print("Guess lower digit") 
+  else:
+    print("Guess bigger digit")  
+
