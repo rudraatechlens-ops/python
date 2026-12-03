@@ -17,4 +17,3 @@ while user_guess != number:
   elif user_guess == number:
     print(f"You win\nTotal Guesses is {count} ")
     break
-  count += 1
