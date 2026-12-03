@@ -8,7 +8,7 @@ if playing != 'yes' and playing != 'y':
 #Count tatal score, if user give correct answer increament score by one.
 score = 0
 
-answer1 = input("What is the process of finding and fixing errors in code called? ").strip().lower()
+answer1 = input("\nWhat is the process of finding and fixing errors in code called? ").strip().lower()
 if answer1 == "debugging":
   print("Correct!")
   score += 1
@@ -78,4 +78,4 @@ if answer10 == "1024 bytes":
 else:
   print("Incorrect")    
 
-print(f"Quiz end\nYou give {score} correct Answer!")   
+print(f"\nEnd Quiz end\nYou give {score} correct Answer!")   
