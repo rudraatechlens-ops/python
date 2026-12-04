@@ -6,11 +6,9 @@ computer_moves = ["Stone","Paper","Scissors"]
 computer_move = random.choice(computer_moves)
 score = 0
 comp_score = 0
-i = 0
 
 while True:
-  i += 1
-  user_pick = input(f"Pick your move/Enter Q to quit, round {i}: ").strip().title()
+  user_pick = input(f"Pick your move/Enter Q to quit: ").strip().title()
 
   if user_pick == "Q":
     break
