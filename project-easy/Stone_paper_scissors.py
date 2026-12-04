@@ -7,15 +7,17 @@ computer_move = random.choice(computer_moves)
 round = int(input("How Many round: "))
 score = 0
 comp_score = 0
+i = 0
 
-for i in range(1,round+1):
+while True:
+  i += 1
   user_pick = input(f"Pick your move/Enter Q to quit, round {i}: ").strip().title()
 
   if user_pick == "Q":
     break
 
   if user_pick not in computer_moves:
-    print("Invalid Move")
+    print(f"Invalid Move {user_pick}")
     continue
 
   if user_pick == computer_move:
