@@ -1,5 +1,5 @@
 #Adventure Game
-
+#above code is a simple text-based adventure game where the player makes choices that affect the outcome of the story. The player can choose to explore different paths, interact with characters, and collect items that may help them in their journey. The game uses input prompts to guide the player through the story and determine the consequences of their actions.
 def main():
   print("Welcome to the Adventure Game!")
   player_name = input("What is your name, adventurer? ")

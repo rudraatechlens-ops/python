@@ -1,4 +1,4 @@
-# Number guessing game 
+# Number guessing game is a simple game where the player has to guess a randomly generated number within a specified range. The player can select the range of numbers, and the program will provide feedback on whether the player's guess is too high or too low until they guess the correct number. The game also keeps track of the number of guesses taken by the player.
 import random
 # quit() this a python Built_in function to quit the program
 

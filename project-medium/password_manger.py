@@ -1,4 +1,5 @@
 #Create a Password Manager 
+#above code is a simple password manager that allows users to store and retrieve their passwords securely. The program prompts the user for a master password, which is used to access the stored passwords. Users can choose to view existing passwords or add new ones. The passwords are stored in a text file called "passwords.txt" in the format "username|password". The program uses the cryptography library for secure password handling.
 import cryptography
 
 def main():

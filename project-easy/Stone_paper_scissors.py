@@ -1,4 +1,4 @@
-# Stone Paper Scissors Game
+# Stone Paper Scissors Game is a simple game where the player competes against the computer by choosing one of three options: Stone, Paper, or Scissors. The computer randomly selects its move, and the winner is determined based on the rules of the game: Stone beats Scissors, Scissors beats Paper, and Paper beats Stone. The game continues until the player decides to quit, and the final scores are displayed at the end.
 import random
 print("STONE PAPER SCISSORS GAME")
 computer_moves = ["Stone","Paper","Scissors"]
