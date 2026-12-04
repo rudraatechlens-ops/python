@@ -9,7 +9,10 @@ score = 0
 comp_score = 0
 
 for _ in range(1,round+1):
-  user_pick = input("Pick your move: ").strip().title()
+  user_pick = input("Pick your move and enter Q to quit: ").strip().title()
+
+  if user_pick == "Q":
+    break
 
   if user_pick == "Stone" and computer_move == "Scissor":
     print(f"Computer Move {computer_move}\nYour Move {user_pick}\nYOU WIN!")
