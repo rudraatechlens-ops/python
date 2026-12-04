@@ -23,17 +23,8 @@ for _ in range(1,round+1):
   elif user_pick == "Scissor" and computer_move == "Paper" :
     print(f"Computer Move {computer_move}\nYour Move {user_pick}\nYOU WIN!")
     score +=1 
+  else:
+    print("You Lose!")
+    comp_score +=1
 
-  if user_pick == "Stone" and computer_move == "Paper":
-    print(f"Computer Move {computer_move}\nYour Move {user_pick}\nYOU LOSE!")
-    comp_score += 1
-  elif user_pick == "Paper" and computer_move == "Scissor":
-    print(f"Computer Move {computer_move}\nYour Move {user_pick}\nYOU LOSE!")
-    comp_score += 1
-  elif user_pick == "Scissor" and computer_move == "Stone":
-    print(f"Computer Move {computer_move}\nYour Move {user_pick}\nYOU LOSE!")
-    comp_score += 1
-
-print(f"Your Score {score} and Computer Score {score}")
-
-
+print(f"Your Score {score} and Computer Score {comp_score}")
