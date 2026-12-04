@@ -8,8 +8,8 @@ round = int(input("How Many round: "))
 score = 0
 comp_score = 0
 
-for _ in range(1,round+1):
-  user_pick = input("Pick your move and enter Q to quit: ").strip().title()
+for i in range(1,round+1):
+  user_pick = input(f"Pick your move/Enter Q to quit, round {i}: ").strip().title()
 
   if user_pick == "Q":
     break
@@ -24,7 +24,7 @@ for _ in range(1,round+1):
     print(f"Computer Move {computer_move}\nYour Move {user_pick}\nYOU WIN!")
     score +=1 
   else:
-    print("You Lose!")
+    print(f"Computer Move {computer_move}\nYour Move {user_pick}\nYOU LOSE!")
     comp_score +=1
 
 print(f"Your Score {score} and Computer Score {comp_score}")
