@@ -17,11 +17,11 @@ def is_digit(select_end_range):
     select_end_range = int(select_end_range)
 
     if select_end_range <= 0:
-      print("End range doesn't be 0")
-      quit()
+      print("End range doesn't be 0 \n")
+      main()
   else:
-    print("Try to enter Digit Next time")
-    quit()
+    print("Try to enter Digit Next time \n")
+    main()
     
   return select_end_range
 
@@ -35,17 +35,16 @@ def number_guessing_game(select_end_range):
   #Run loop until user guess is Equal to random number 
   while True:
     count += 1 
-
   #Check select_end_range is digit and then convert it into in interger
     user_guess = input("Guess the number: ") 
     if user_guess.isdigit():
       user_guess = int(user_guess)
     else:
-      print("Try to enter Digit Next time")
+      print("Try to enter Digit Next time \n")
       continue
     
     if user_guess == number:
-      print(f"\nYou win\nTotal Guesses is {count} ")
+      print(f"\nYou win, system generated number was {number}\nTotal Guesses is {count} ")
       break
     elif user_guess > number:
       print("Guess lower digit") 
