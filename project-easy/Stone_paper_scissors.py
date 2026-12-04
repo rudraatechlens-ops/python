@@ -1,10 +1,9 @@
 # Stone Paper Scissors Game
 import random
-print("STONE PAPER SCISSOR")
-computer_moves = ["Stone","Paper","Scissor"]
+print("STONE PAPER SCISSORS GAME")
+computer_moves = ["Stone","Paper","Scissors"]
 
 computer_move = random.choice(computer_moves)
-round = int(input("How Many round: "))
 score = 0
 comp_score = 0
 i = 0
@@ -22,13 +21,13 @@ while True:
 
   if user_pick == computer_move:
     print(f"Computer Move {computer_move}\nDRAW!")
-  elif user_pick == "Stone" and computer_move == "Scissor":
+  elif user_pick == "Stone" and computer_move == "Scissors":
     print(f"Computer Move {computer_move}\nYour YOU WIN!")
     score +=1 
   elif user_pick == "Paper" and computer_move == "Stone":
     print(f"Computer Move {computer_move}\nYOU WIN!")
     score +=1 
-  elif user_pick == "Scissor" and computer_move == "Paper" :
+  elif user_pick == "Scissors" and computer_move == "Paper" :
     print(f"Computer Move {computer_move}\nYOU WIN!")
     score +=1 
   else:
