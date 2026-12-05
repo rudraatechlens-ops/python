@@ -6,7 +6,8 @@ import random
 
 def roll_dice():
     """Simulate rolling a six-sided die."""
-    return random.randint(1, 6)
+    value = random.randint(1, 6)
+    return value
 
 while True:
     num_players = input("How many players are playing? (2-4): ")
@@ -21,7 +22,6 @@ while True:
 
 max_score = 40
 players_scores = [0] * num_players
-print(players_scores)
 
 while max(players_scores) < max_score:
   for player_idx in range(num_players):
@@ -32,15 +32,15 @@ while max(players_scores) < max_score:
       choice = input(f"Player {player_idx + 1}, do you want to roll the dice? (y): ").lower()
       if choice != 'y':
         break
-      roll = roll_dice()
+      values = roll_dice()
 
-      if roll == 1:
+      if values == 1:
         print(f"Player {player_idx + 1} rolled a 1!\nTurn over, no points added.\n")
         current_score = 0
         break
       else:
-        current_score += roll
-        print("you rolled a", roll)
+        current_score += values
+        print("you rolled a", values)
 
       print(f"Current score: {current_score}")
 
