@@ -1,6 +1,6 @@
 # Pig Game Implementation
 # About the Game:
-# Pig is a simple dice game where players take turns to roll a die and accumulate points.
+# Pig is a simple dice game where players take turns to roll a die. The goal is to reach a certain score (in this case, 40) before the other players. On each turn, a player can roll the die as many times as they want, adding the rolled number to their turn total. However, if they roll a 1, they lose all points for that turn and their turn ends. Players can choose to "hold" and add their turn total to their overall score instead of risking rolling a 1.
 
 import random
 
