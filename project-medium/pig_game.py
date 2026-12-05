@@ -20,14 +20,14 @@ while True:
          print("Invalid input. Please enter a number.")
 
 max_score = 40
-players_scores = [0 for _ in range(num_players)]  # or use [0] * num_players
+players_scores = [0] * num_players
 print(players_scores)
 
 while max(players_scores) < max_score:
   for player_idx in range(num_players):
     current_score = 0
-    print(f"\nPlayer {player_idx + 1}'s turn. Current total score: {players_scores[player_idx]}\n")
-    
+    print(f"\nPlayer {player_idx + 1}'s turn. Current total score: {players_scores[player_idx]} {players_scores}\n")
+
     while True:
       choice = input(f"Player {player_idx + 1}, do you want to roll the dice? (y): ").lower()
       if choice != 'y':
@@ -45,7 +45,7 @@ while max(players_scores) < max_score:
       print(f"Current score: {current_score}")
 
     players_scores[player_idx] += current_score
-    print(f" Your total score is now: {players_scores[player_idx]}")
+    print(f"Your total score is now: {players_scores[player_idx]}")
 
 wins_score = max(players_scores)
 winning_players = players_scores.index(wins_score)
