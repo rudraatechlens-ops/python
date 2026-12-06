@@ -1,4 +1,5 @@
 #Timed math challenge
+#About: This program generates a series of random math problems for the user to solve. The user is timed on how long it takes to complete the problems, and the program keeps track of how many incorrect answers were given.
 import random
 import time
 
