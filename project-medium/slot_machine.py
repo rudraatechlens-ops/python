@@ -6,8 +6,15 @@ MIN_BET = 1
 def main():
     balance = deposit()
     lines = get_number_of_lines()
-    bet = get_bet(balance)
-    print(f"{balance} deposited. You are betting ${bet} on {lines} lines.")
+    while True:
+        bet = get_bet()
+        total = bet * lines
+        if total > balance:
+            print("Insufficient balance")
+        else:
+            break            
+
+    print(f"{balance} deposited. You are betting ${bet} on {lines} lines. Your total bet is ${total}")
 
 def deposit():
     while True:
@@ -29,16 +36,13 @@ def get_number_of_lines():
                 return lines
         print("Please enter a valid number of lines.")
 
-def get_bet(balance):
+def get_bet():
     while True:
         amount = input("Enter the bet amount for each line $: ")
         if amount.isdigit():
             amount = int(amount)
             if MIN_BET <= amount <= MAX_BET:
-                if amount > balance:
-                    print(f"Insufficient balance.")
-                else:
-                    break
+                break
             else:
                 print(f"Bet amount must be between ${MIN_BET} and ${MAX_BET}.")
         else:

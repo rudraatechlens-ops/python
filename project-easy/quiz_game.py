@@ -4,7 +4,7 @@ print("Welcome to computer QUIZ by py Rudra ")
 # Ask whether the player wants to start the quiz.
 playing = input("You want to play Game YES/No: ").strip().lower()
 if playing != 'yes' and playing != 'y':
-  quit()
+  quit("Good by!")
 
 # Keep track of how many answers the player gets right.
 score = 0
